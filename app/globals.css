@@ -1,0 +1,22 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body {
+  background: linear-gradient(135deg, #1a0a2e 0%, #2d1b4e 50%, #1a0a2e 100%);
+  min-height: 100vh;
+}
+
+.card-glow {
+  box-shadow: 0 0 40px rgba(124, 58, 237, 0.3);
+}
+
+.chart-line {
+  stroke: #a78bfa;
+  stroke-width: 2;
+  fill: none;
+}
+
+.chart-area {
+  fill: url(#gradient);
+}
